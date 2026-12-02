@@ -16,6 +16,9 @@ A lightweight itinerary planner for Pune forts and heritage sites, with checkpoi
 
 **Built with:** HTML · CSS · JavaScript
 
+### [ROS 2 + ArduPilot SITL hardware](https://github.com/sj176644-maker/ros2-ardupilot-sitl-hardware) · Fork
+A forked ROS 2 Humble + MAVROS integration project for ArduPilot SITL simulation and hardware workflows.
+
 ## Currently exploring
 
 - Robotics workflows with ROS 2, MAVROS, and ArduPilot SITL
@@ -33,4 +36,4 @@ A lightweight itinerary planner for Pune forts and heritage sites, with checkpoi
 
 ---
 
-Feel free to explore the repositories above or connect through [GitHub](https://github.com/sj176644-maker).
+Explore the repositories above or connect through [GitHub](https://github.com/sj176644-maker).
